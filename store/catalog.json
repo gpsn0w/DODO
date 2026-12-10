@@ -20,7 +20,32 @@
       "bundle": "apps/stopwatch-1.0.0.dodoapp",
       "sha256": "6a16ef32134bc49e268b4c99cb6d276c893623360fbce4ffa680e525c8174c11",
       "size": 5425
+    },
+    {
+      "id": "gcal",
+      "name": "GOOGLE КАЛЕНДАР",
+      "kind": "plugin",
+      "version": "1.0.0",
+      "short": "„Какво имам днес?“ — DODO знае.",
+      "desc": "Твоят Google Календар в DODO стил: какво е СЕГА, какво следва, днес, утре, седмицата и месеца. Повтарящи се събития, часови зони, няколко календара наведнъж. DODO те подсеща 10 минути преди всяко събитие. Свързва се само с таен адрес — без вход с парола, нищо не се пише в календара ти.",
+      "news": "Първа версия: ДНЕС / УТРЕ / 7 ДНИ / 30 ДНИ, подсещане 10 мин преди, български празници с едно натискане.",
+      "perms": [
+        "net",
+        "storage",
+        "sound",
+        "notify"
+      ],
+      "hosts": [
+        "calendar.google.com"
+      ],
+      "featured": true,
+      "width": 560,
+      "height": 600,
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"1.5\"/><path d=\"M3.5 9.5h17M8 3v4M16 3v4\"/><path d=\"M8.5 13h2M13.5 13h2M8.5 16.5h2\" stroke-width=\"2\"/></svg>",
+      "bundle": "apps/gcal-1.0.0.dodoapp",
+      "sha256": "4e0e35487ec7ddf67b0629611b013efe8f11be449040481c296906f03132dee5",
+      "size": 42076
     }
   ],
-  "generated": "2026-12-10T08:47:15.667Z"
+  "generated": "2026-12-10T10:04:47.338Z"
 }
