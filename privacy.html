@@ -45,7 +45,7 @@
   </header>
 
   <h1>Политика за поверителност</h1>
-  <div class="updated">Последна редакция: 2 септември 2026 г.</div>
+  <div class="updated">Последна редакция: 10 декември 2026 г.</div>
 
   <p class="lead">DODO е личен помощник, който работи <b>на твоя компютър</b>. Направен е така, че данните ти да остават при теб. Не събираме, не продаваме и не следим личните ти данни.</p>
 
@@ -68,7 +68,12 @@
   <p>Тези заявки съдържат само необходимото (например името на града за времето) и не носят твоя самоличност.</p>
 
   <h2>3. Гласът и микрофонът</h2>
-  <p>Микрофонът е <b>изключен по подразбиране</b> и се включва само когато натиснеш копчето с микрофона. Разпознаването на реч и говорът се извършват <b>на самото устройство</b> (локални модели) — звукът ти <b>не се качва в облак</b> и не се праща на трети страни.</p>
+  <p>Микрофонът е <b>изключен по подразбиране</b> и се включва само когато натиснеш копчето с микрофона. Говорът на DODO се прави <b>на самото устройство</b>. Разпознаването на реч има два режима:</p>
+  <ul>
+    <li><b>Онлайн глас (по подразбиране)</b> — краткият запис на командата се праща криптирано (HTTPS) до сървъра на DODO в Cloudflare (Workers AI, модел Whisper), превръща се в текст и <b>веднага се забравя</b> — не се записва, не се пази и не се ползва за обучение. Заедно с него отива само случаен номер на инсталацията (за защита от претоварване), без име, имейл или друго, което те идентифицира. Работи бързо и точно <b>на всеки компютър</b>.</li>
+    <li><b>Офлайн глас</b> — кажи „само локален глас“ и разпознаването става изцяло на компютъра (whisper.cpp); звукът <b>никога не излиза</b> от него. Изисква по-силен компютър — на слаби машини може да е бавно или да не работи добре. Ако няма интернет или онлайн гласът не отговори, DODO сам минава на офлайн.</li>
+  </ul>
+  <p>Върнеш се към онлайн с „облачен глас“.</p>
 
   <h2>4. Съхранение и защита</h2>
   <p>Данните ти се пазят в папката на приложението на твоя компютър. Чувствителните неща (заключени бележки, ключове) са <b>шифровани с твой ключ/код</b> — само ти можеш да ги отвориш. Ние нямаме достъп до тях.</p>
@@ -91,7 +96,7 @@
   <div class="en">
     <h2>Privacy Policy (English)</h2>
     <p>DODO is a personal assistant that runs <b>on your own computer</b>. It works offline and is built so your data stays with you. We do <b>not</b> collect, sell or track your personal data, and there is no account or cloud on our side.</p>
-    <p>DODO stores your conversations, notes and settings <b>locally on your device</b>; sensitive items are encrypted with your own key. It connects to the internet only for things you ask for — weather (Open-Meteo), news headlines, answering questions via public web search (e.g., DuckDuckGo), downloading music you link, and checking for app updates — and those requests do not carry your identity. The microphone is off by default and turns on only when you press the mic button; speech recognition and voice run <b>on your device</b> and are never uploaded. The app uses no advertising cookies and no analytics tracking.</p>
+    <p>DODO stores your conversations, notes and settings <b>locally on your device</b>; sensitive items are encrypted with your own key. It connects to the internet only for things you ask for — weather (Open-Meteo), news headlines, answering questions via public web search (e.g., DuckDuckGo), downloading music you link, and checking for app updates — and those requests do not carry your identity. The microphone is off by default and turns on only when you press the mic button; DODO's own voice runs <b>on your device</b>. Speech recognition has two modes: <b>online voice</b> (default) sends the short command recording over HTTPS to DODO's Cloudflare server (Workers AI, Whisper), turns it into text and <b>forgets it immediately</b> — nothing is stored or used for training, and only a random install number goes with it; it works fast on <b>any computer</b>. <b>Offline voice</b> (say „само локален глас“) recognises speech entirely on your computer and audio never leaves it, but it needs a stronger computer and may be slow or unreliable on weak machines. Without internet DODO switches to offline by itself. The app uses no advertising cookies and no analytics tracking.</p>
     <p>Questions? Contact <a href="mailto:gzhechevpro@gmail.com">gzhechevpro@gmail.com</a>.</p>
   </div>
 
