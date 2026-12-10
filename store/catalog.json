@@ -1,0 +1,26 @@
+{
+  "v": 1,
+  "apps": [
+    {
+      "id": "stopwatch",
+      "name": "СЕКУНДОМЕР",
+      "kind": "app",
+      "version": "1.0.0",
+      "short": "Хронометър с обиколки.",
+      "desc": "Секундомер в DODO стил: старт, пауза, обиколки. Обиколките се пазят, дори да затвориш DODO.",
+      "news": "Първа версия.",
+      "perms": [
+        "sound",
+        "storage"
+      ],
+      "featured": true,
+      "width": 420,
+      "height": 460,
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"13.5\" r=\"7.5\"/><path d=\"M12 13.5V9.5M10 2.5h4M12 2.5v3.5M18.5 6l1.5-1.5\"/></svg>",
+      "bundle": "apps/stopwatch-1.0.0.dodoapp",
+      "sha256": "6a16ef32134bc49e268b4c99cb6d276c893623360fbce4ffa680e525c8174c11",
+      "size": 5425
+    }
+  ],
+  "generated": "2026-12-10T08:47:15.667Z"
+}
