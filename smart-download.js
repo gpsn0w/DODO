@@ -9,7 +9,7 @@
 	var V = "1.5.9", BASE = "https://github.com/gpsn0w/DODO/releases/download/v" + V + "/";
 	var FILES = {
 		mac: { href: BASE + "DODO-" + V + "-arm64.dmg", key: "mac", ico: "⌘", bg: "▼ Изтегли за Mac", en: "▼ Download for Mac" },
-		win: { href: BASE + "DODO-Setup-" + V + ".exe", key: "win", ico: "⊞", bg: "▼ Изтегли за Windows (тестова)", en: "▼ Download for Windows (test)" },
+		win: { href: BASE + "DODO-Setup-" + V + ".exe", key: "win", ico: "⊞", bg: "▼ Изтегли за Windows", en: "▼ Download for Windows" },
 		deb: { href: BASE + "DODO-" + V + "-amd64.deb", key: "deb", ico: "🐧", bg: "▼ Изтегли .deb", en: "▼ Download .deb" },
 		rpm: { href: BASE + "DODO-" + V + "-x86_64.rpm", key: "rpm", ico: "🐧", bg: "▼ Изтегли .rpm", en: "▼ Download .rpm" }
 	};
