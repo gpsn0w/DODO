@@ -1137,3 +1137,11 @@ body.lang-glitching::before {
   box-shadow: inset 0 2px 0 rgba(var(--rgb-green),.75),
               0 16px 46px rgba(0,0,0,.55), 0 0 26px rgba(var(--rgb-green),.16); }
 .btn:not(.ghost):hover{ box-shadow: 0 0 26px rgba(var(--rgb-green),.4); }
+
+/* „Додо, диагностика" — как се праща отчет при бъг */
+.diag-tip a { color: var(--green); }
+.diag-box { max-width: 720px; margin: 0 auto 20px; padding: 24px 28px; }
+.diag-box h3 { margin: 0 0 12px; font-size: 17px; }
+.diag-box ol { margin: 0 0 12px; padding-left: 22px; line-height: 1.7; }
+.diag-box li b { color: var(--green); }
+.diag-box p { margin: 0; font-size: 13px; opacity: .75; }
