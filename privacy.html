@@ -45,35 +45,36 @@
   </header>
 
   <h1>Политика за поверителност</h1>
-  <div class="updated">Последна редакция: 10 декември 2026 г.</div>
+  <div class="updated">Последна редакция: 13 декември 2026 г.</div>
 
   <p class="lead">DODO е личен помощник, който работи <b>на твоя компютър</b>. Направен е така, че данните ти да остават при теб. Не събираме, не продаваме и не следим личните ти данни.</p>
 
   <div class="box">
-    <b>Накратко:</b> DODO работи офлайн. Няма реклами, няма проследяване, нищо не се пази в облак — единственото, което по подразбиране минава през сървъра на DODO, е гласовата команда (превръща се в текст и се забравя; с „само локален глас“ и тя остава на компютъра). Разговорите, бележките и настройките ти живеят само на твоята машина.
+    <b>Накратко:</b> Няма реклами, няма проследяване и разговорите ти не се пазят в облак. Разговорите, бележките и настройките ти живеят само на твоята машина. През сървъра на DODO минава гласовата команда: превръща се в текст и се забравя. Ако не искаш и това, напиши „изключи гласа“.
   </div>
 
   <h2>1. Какви данни събираме</h2>
-  <p><b>Никакви лични данни не се изпращат към нас.</b> DODO не изисква регистрация и не създава профил при нас. Всичко, което кажеш, напишеш или запазиш — разговори, бележки, будилници, ключове — се обработва и съхранява <b>локално на твоето устройство</b>.</p>
+  <p>DODO не изисква регистрация и не създава профил при нас. Разговорите, бележките, будилниците и ключовете ти се съхраняват <b>локално на твоето устройство</b>. Единственото, което стига до нашия сървър, е записът на гласовата команда, описан в точка 3.</p>
 
   <h2>2. Интернет — кога и защо</h2>
-  <p>DODO работи и без интернет. Връзка се ползва само за няколко ясни неща, които сам поискаш:</p>
+  <p>С писане DODO върши основното и без интернет. Връзка се ползва за няколко ясни неща:</p>
   <ul>
     <li><b>Време</b> — заявка към Open-Meteo за прогнозата на избрания град.</li>
     <li><b>Новини</b> — заглавия от публични емисии (напр. Google News).</li>
     <li><b>Отговори на въпроси</b> — търсене в публични източници в мрежата (напр. DuckDuckGo), за да намери отговор и да посочи откъде е.</li>
     <li><b>Сваляне на музика</b> — когато сам поставиш връзка в DODO GRAB.</li>
-    <li><b>Обновления</b> — проверка за нова версия на приложението.</li>
+    <li><b>Гласови команди</b> — виж точка 3.</li>
+    <li><b>DODO STORE и обновления</b> — проверка при пускане и на няколко часа. Поправките на вградените приложения се свалят сами (можеш да го изключиш; критичните се слагат винаги). Новото DODO се сваля само когато ти натиснеш.</li>
   </ul>
   <p>Тези заявки съдържат само необходимото (например името на града за времето) и не носят твоя самоличност.</p>
 
   <h2>3. Гласът и микрофонът</h2>
-  <p>Микрофонът е <b>изключен по подразбиране</b> и се включва само когато натиснеш копчето с микрофона. Говорът на DODO се прави <b>на самото устройство</b>. Разпознаването на реч има два режима:</p>
+  <p>Микрофонът е <b>изключен по подразбиране</b> и се включва само когато натиснеш копчето с микрофона. Говорът на DODO се прави <b>на самото устройство</b>. Гласовите команди искат интернет.</p>
   <ul>
-    <li><b>Онлайн глас (по подразбиране)</b> — краткият запис на командата се праща криптирано (HTTPS) до сървъра на DODO в Cloudflare (Workers AI, модел Whisper), превръща се в текст и <b>веднага се забравя</b> — не се записва, не се пази и не се ползва за обучение. Заедно с него отива само случаен номер на инсталацията (за защита от претоварване), без име, имейл или друго, което те идентифицира. Работи бързо и точно <b>на всеки компютър</b>.</li>
-    <li><b>Офлайн глас</b> — кажи „само локален глас“ и разпознаването става изцяло на компютъра (whisper.cpp); звукът <b>никога не излиза</b> от него. Изисква по-силен компютър — на слаби машини може да е бавно или да не работи добре. Ако няма интернет или онлайн гласът не отговори, DODO сам минава на офлайн.</li>
+    <li>Краткият запис на командата се праща криптирано (HTTPS) до сървъра на DODO в Cloudflare (Workers AI, модел Whisper), превръща се в текст и <b>веднага се забравя</b> — не се записва, не се пази и не се ползва за обучение.</li>
+    <li>С него отива случаен номер на инсталацията, без име или имейл. За да не претовари някой сървъра, броим колко секунди реч са минали за деня от един интернет адрес. Адресът не се пази: остава само еднопосочен отпечатък, който се сменя всеки ден и се трие сам след около 25 часа.</li>
+    <li>Не искаш звукът да излиза от компютъра? Напиши „изключи гласа“ и ползвай DODO с писане. Връщаш го с „включи гласа“.</li>
   </ul>
-  <p>Върнеш се към онлайн с „облачен глас“.</p>
 
   <h2>4. Съхранение и защита</h2>
   <p>Данните ти се пазят в папката на приложението на твоя компютър. Чувствителните неща (заключени бележки, ключове) са <b>шифровани с твой ключ/код</b> — само ти можеш да ги отвориш. Ние нямаме достъп до тях.</p>
@@ -95,8 +96,8 @@
 
   <div class="en">
     <h2>Privacy Policy (English)</h2>
-    <p>DODO is a personal assistant that runs <b>on your own computer</b>. It works offline and is built so your data stays with you. We do <b>not</b> collect, sell or track your personal data, and nothing is stored in a cloud on our side — the only thing that passes through DODO's server by default is the spoken command, which is turned into text and immediately forgotten (say „само локален глас“ to keep even that on your computer).</p>
-    <p>DODO stores your conversations, notes and settings <b>locally on your device</b>; sensitive items are encrypted with your own key. It connects to the internet only for things you ask for — weather (Open-Meteo), news headlines, answering questions via public web search (e.g., DuckDuckGo), downloading music you link, and checking for app updates — and those requests do not carry your identity. The microphone is off by default and turns on only when you press the mic button; DODO's own voice runs <b>on your device</b>. Speech recognition has two modes: <b>online voice</b> (default) sends the short command recording over HTTPS to DODO's Cloudflare server (Workers AI, Whisper), turns it into text and <b>forgets it immediately</b> — nothing is stored or used for training, and only a random install number goes with it; it works fast on <b>any computer</b>. <b>Offline voice</b> (say „само локален глас“) recognises speech entirely on your computer and audio never leaves it, but it needs a stronger computer and may be slow or unreliable on weak machines. Without internet DODO switches to offline by itself. The app uses no advertising cookies and no analytics tracking.</p>
+    <p>DODO is a personal assistant that runs <b>on your own computer</b>. It is built so your data stays with you. We do <b>not</b> sell or track your personal data, and your conversations are not stored in a cloud — the only thing that passes through DODO's server is the spoken command, which is turned into text and immediately forgotten (type „изключи гласа“ to turn voice off).</p>
+    <p>DODO stores your conversations, notes and settings <b>locally on your device</b>; sensitive items are encrypted with your own key. It connects to the internet only for things you ask for — weather (Open-Meteo), news headlines, answering questions via public web search (e.g., DuckDuckGo), downloading music you link, and the store and updates (fixes for the built-in apps download by themselves; you can turn this off, except for critical ones) — and those requests do not carry your identity. The microphone is off by default and turns on only when you press the mic button; DODO's own voice runs <b>on your device</b>. Voice commands need internet: the short recording goes over HTTPS to DODO's Cloudflare server (Workers AI, Whisper), becomes text and is <b>forgotten immediately</b> — it is not stored or used for training. A random install number goes with it. To prevent overload we count the seconds of speech per internet address per day; the address itself is not kept, only a one-way fingerprint that changes daily and is deleted after about 25 hours. The app uses no advertising cookies and no analytics tracking.</p>
     <p>Questions? Contact <a href="mailto:gzhechev01@proton.me">gzhechev01@proton.me</a>.</p>
   </div>
 

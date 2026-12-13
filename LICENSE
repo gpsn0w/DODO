@@ -45,7 +45,10 @@ DODO Е БЕЗПЛАТЕН, НО НЕ Е БЕЗ СОБСТВЕНИК
   6. Възпроизвеждане на външния вид: ядрото от частици и неговата анимация,
      подредбата на екрана, иконите, звуците, текстовете и репликите на DODO,
      нито създаване на продукт, който изглежда като DODO или може да бъде
-     объркан с него.
+     объркан с него. Това важи и за характерния подбор, съчетание и подредба
+     на функциите, приложенията, менютата, командите и анимациите на DODO
+     (DODO BEAT, DODO GRAB, DODO STORE и останалите) като едно цяло, също и
+     когато са написани наново с друг код.
 
   7. Ползване на кода, текстовете, звуците, модела за разпознаване на думата
      „Додо" или други части на DODO за създаване на друг продукт, включително
@@ -62,6 +65,11 @@ DODO Е БЕЗПЛАТЕН, НО НЕ Е БЕЗ СОБСТВЕНИК
 изтеглено от официалния сайт или официалните издания на DODO. За фирмено
 или друго ползване е нужно писмено съгласие. Разрешението се прекратява само
 при нарушаване на тези условия.
+
+Непубликуваните решения, алгоритми, планове и бъдещи функции на DODO са
+търговска тайна по Закона за защита на търговската тайна. Подражанието, което
+води до заблуда или използва чуждата известност, е и нелоялна конкуренция по
+Закона за защита на конкуренцията.
 
 Нищо тук не ограничава правата, които законът дава задължително на
 ползвателя, нито правата по лицензите на чуждите съставки.
@@ -91,7 +99,6 @@ DODO Е БЕЗПЛАТЕН, НО НЕ Е БЕЗ СОБСТВЕНИК
 
   Electron, Node.js, Express          MIT
   three.js                            MIT
-  whisper.cpp                         MIT
   Piper, piper-phonemize              MIT
   eSpeak NG (към Piper)               GPL-3.0
   ONNX Runtime                        MIT
@@ -112,7 +119,9 @@ non-commercial use of an official copy is allowed. Without prior written permiss
 redistribute, modify, decompile (except where mandatory law allows), sell or
 rent it; use its code, texts, sounds, look and feel or wake-word model in
 another product; use the DODO name or core logo for other goods or services;
-or remove authorship marks. Text and data mining, including AI training, is
+or remove authorship marks. The distinctive selection,
+combination and arrangement of DODO's features, apps, menus, commands and
+animations may not be reproduced as a whole, even with rewritten code. Text and data mining, including AI training, is
 expressly reserved under Article 4(3) of Directive (EU) 2019/790.
 Third-party components keep their own licences. The Bulgarian text prevails.
 
