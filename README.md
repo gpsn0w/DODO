@@ -40,5 +40,5 @@ product are the human's; the AI is the tool.
   направен за хората тук.
   Emil Zhechev — the idea for DODO to be a Bulgarian assistant: to speak and
   understand Bulgarian, made for the people here.
-  © 2026 Габриел Жечев · Емил Жечев.
+  © 2026 Габриел Жечев.
 -->
