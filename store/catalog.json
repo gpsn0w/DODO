@@ -239,10 +239,10 @@
       "id": "gmail",
       "name": "GMAIL",
       "kind": "plugin",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "short": "„Прати имейл на Иван, че закъснявам“ — DODO го пише, ти натискаш ИЗПРАТИ.",
       "desc": "Пращане на имейли от твоя Gmail през DODO — с глас или на ръка. DODO написва писмото, показва ти го и тръгва САМО когато натиснеш ИЗПРАТИ. Свързваш го с едно натискане; DODO може само да ПРАЩА, не чете пощата ти. Паролата ти остава при Google, прекъсваш по всяко време.",
-      "news": "Първа версия: свързване с едно натискане, писмо с глас, ИЗПРАТИ само след преглед.",
+      "news": "Отбелязано като ТЕСТОВО: още го пробваме.",
       "perms": [
         "google",
         "storage",
@@ -261,16 +261,17 @@
         "tip": "DODO може само да праща — не вижда входящата ти поща. Нищо не тръгва без твоето ИЗПРАТИ. Махаш достъпа с **ПРЕКЪСНИ**."
       },
       "featured": false,
+      "beta": true,
       "width": 520,
       "height": 600,
       "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3\" y=\"5.5\" width=\"18\" height=\"13\" rx=\"1.5\"/><path d=\"M3.5 6.5l8.5 6.5 8.5-6.5\"/><path d=\"M3.5 18l6-5.5M20.5 18l-6-5.5\" opacity=\".6\"/></svg>",
-      "bundle": "apps/gmail-1.0.0.dodoapp",
-      "sha256": "9d0c60fe3c37fd79cb1592f9b00e34035eb1107bea9cfb6454bf2320a749bb7a",
-      "size": 22215,
+      "bundle": "apps/gmail-1.0.1.dodoapp",
+      "sha256": "e8558b33190edbd0f1438e1a2ef2fcdc7dbd5a0db78b8d15f16256c007abb9cc",
+      "size": 22154,
       "minDodo": "1.7.9"
     }
   ],
-  "generated": "2026-12-17T17:08:29.554Z",
+  "generated": "2026-12-19T15:39:50.293Z",
   "blocked": [],
   "layout": [
     {
