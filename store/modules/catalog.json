@@ -1,6 +1,16 @@
 {
   "v": 1,
-  "apps": [],
+  "apps": [
+    {
+      "id": "grab",
+      "name": "GRAB",
+      "version": "1.0.3",
+      "news": "Отварянето на СВАЛЯНЕ вече не забива на Windows",
+      "bundle": "pkgs/grab-1.0.3.dodomod",
+      "sha256": "3b91f38533ddd2e739d0c7b692f324363594696d3bd843a9409e33d2d77adf08",
+      "size": 32262
+    }
+  ],
   "blocked": [],
-  "generated": "2026-12-10T15:17:15.402Z"
+  "generated": "2026-12-19T14:44:19.775Z"
 }
