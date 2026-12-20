@@ -269,9 +269,44 @@
       "sha256": "e8558b33190edbd0f1438e1a2ef2fcdc7dbd5a0db78b8d15f16256c007abb9cc",
       "size": 22154,
       "minDodo": "1.7.9"
+    },
+    {
+      "id": "home",
+      "name": "DODO ДОМ",
+      "kind": "app",
+      "version": "1.1.0",
+      "short": "Телевизорът, Google TV, Xbox и компютърът — с глас или с едно натискане.",
+      "desc": "DODO управлява устройствата вкъщи: включва и изключва телевизора (Android TV и Google TV — Philips, Sony, TCL, Google TV Streamer…), пуска YouTube, Netflix и другите, сменя звука; Xbox — включва, изключва, пуска игрите ти и е дистанционно (през акаунта ти, а вкъщи направо по WiFi — мигновено); компютъра събужда с Wake on LAN.",
+      "news": "Xbox: свързване с Xbox акаунта, игрите ти с един бутон или с глас („пусни Fortnite на xbox-а“), бутоните на контролера по WiFi — мигновено.",
+      "perms": [
+        "home",
+        "storage",
+        "sound"
+      ],
+      "level": "easy",
+      "guide": {
+        "time": "1 мин",
+        "steps": [
+          "Натисни **ИНСТАЛИРАЙ** и отвори **DODO ДОМ** от дока. DODO сам намира устройствата в мрежата.",
+          "Телевизор: натисни **СВЪРЖИ** — на телевизора излиза 6-знаков код. Напиши го и натисни **ГОТОВО**.",
+          "Xbox: натисни **ДОБАВИ**, после **СВЪРЖИ XBOX АКАУНТА** и влез при Microsoft. На Xbox-а: Settings → Devices & connections → Remote features → **Enable remote features**, а Power mode → **Sleep**.",
+          "Компютър: **+ КОМПЮТЪР**, име и MAC адрес. В BIOS-а трябва да е включен Wake on LAN.",
+          "После кажи на DODO: **„включи телевизора“**, **„пусни YouTube на стриймъра“**, **„пусни Fortnite на xbox-а“**, **„какви игри имам“**, **„изключи xbox-а“**, **„усили звука на телевизора“**."
+        ],
+        "tip": "Работи само когато компютърът с DODO е в същата мрежа като устройствата."
+      },
+      "featured": false,
+      "beta": true,
+      "width": 780,
+      "height": 720,
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#6ee7b7\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3.5 11 12 4l8.5 7\"/><path d=\"M5.5 9.5V20h13V9.5\"/><rect x=\"8.5\" y=\"12.5\" width=\"7\" height=\"4.5\" rx=\".5\"/><path d=\"M10.5 19h3\"/></svg>",
+      "bundle": "apps/home-1.1.0.dodoapp",
+      "sha256": "7556fe21226f8e9a9ef49998610ed0d9f36682410c967ce41b42220ed76de7e9",
+      "size": 72996,
+      "minDodo": "1.8.0"
     }
   ],
-  "generated": "2026-12-19T15:39:50.293Z",
+  "generated": "2026-12-20T17:45:50.712Z",
   "blocked": [],
   "layout": [
     {
