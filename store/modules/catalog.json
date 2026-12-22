@@ -13,13 +13,13 @@
     {
       "id": "beat",
       "name": "DODO BEAT",
-      "version": "1.0.3",
-      "news": "Нов бутон ↗ PING — пращаш песента, която свири, на приятел",
-      "bundle": "pkgs/beat-1.0.3.dodomod",
-      "sha256": "00e0f0e3050bae7f3462fc7631b400d7303aadc4b50654631d7b74efa6e98ad1",
-      "size": 57375
+      "version": "1.0.4",
+      "news": "BEAT 1.0.4: имената на харесаните песни + нов плейлист",
+      "bundle": "pkgs/beat-1.0.4.dodomod",
+      "sha256": "7d69c309f43dd254cf1a04ed0da257d648758d59f4fd5530cb79bd28ad15a3f2",
+      "size": 59958
     }
   ],
   "blocked": [],
-  "generated": "2026-12-22T21:36:26.869Z"
+  "generated": "2026-12-22T23:17:13.886Z"
 }
