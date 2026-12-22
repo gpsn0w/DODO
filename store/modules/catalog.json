@@ -9,8 +9,17 @@
       "bundle": "pkgs/grab-1.0.3.dodomod",
       "sha256": "3b91f38533ddd2e739d0c7b692f324363594696d3bd843a9409e33d2d77adf08",
       "size": 32262
+    },
+    {
+      "id": "beat",
+      "name": "DODO BEAT",
+      "version": "1.0.3",
+      "news": "Нов бутон ↗ PING — пращаш песента, която свири, на приятел",
+      "bundle": "pkgs/beat-1.0.3.dodomod",
+      "sha256": "00e0f0e3050bae7f3462fc7631b400d7303aadc4b50654631d7b74efa6e98ad1",
+      "size": 57375
     }
   ],
   "blocked": [],
-  "generated": "2026-12-19T14:44:19.775Z"
+  "generated": "2026-12-22T21:36:26.869Z"
 }
