@@ -13,13 +13,13 @@
     {
       "id": "beat",
       "name": "DODO BEAT",
-      "version": "1.0.4",
-      "news": "BEAT 1.0.4: имената на харесаните песни + нов плейлист",
-      "bundle": "pkgs/beat-1.0.4.dodomod",
-      "sha256": "7d69c309f43dd254cf1a04ed0da257d648758d59f4fd5530cb79bd28ad15a3f2",
-      "size": 59958
+      "version": "1.0.5",
+      "news": "BEAT 1.0.5: празна лента, триене на плейлист, бъгове",
+      "bundle": "pkgs/beat-1.0.5.dodomod",
+      "sha256": "eaca5b8e5cb3f1e3c60453e218a0a6fc2451952a97d64d341ffac763042b9b9b",
+      "size": 63178
     }
   ],
   "blocked": [],
-  "generated": "2026-12-22T23:17:13.886Z"
+  "generated": "2026-12-22T23:40:14.982Z"
 }
