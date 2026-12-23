@@ -2,15 +2,6 @@
   "v": 1,
   "apps": [
     {
-      "id": "grab",
-      "name": "GRAB",
-      "version": "1.0.3",
-      "news": "Отварянето на СВАЛЯНЕ вече не забива на Windows",
-      "bundle": "pkgs/grab-1.0.3.dodomod",
-      "sha256": "3b91f38533ddd2e739d0c7b692f324363594696d3bd843a9409e33d2d77adf08",
-      "size": 32262
-    },
-    {
       "id": "beat",
       "name": "DODO BEAT",
       "version": "1.0.5",
@@ -18,8 +9,17 @@
       "bundle": "pkgs/beat-1.0.5.dodomod",
       "sha256": "eaca5b8e5cb3f1e3c60453e218a0a6fc2451952a97d64d341ffac763042b9b9b",
       "size": 63178
+    },
+    {
+      "id": "grab",
+      "name": "GRAB",
+      "version": "1.0.4",
+      "news": "GRAB 1.0.4: цели албуми в своя папка",
+      "bundle": "pkgs/grab-1.0.4.dodomod",
+      "sha256": "5aff5e92a77e52a72260f6172235806d1f85e17d6fe99dceb312a164045bfc99",
+      "size": 36562
     }
   ],
   "blocked": [],
-  "generated": "2026-12-22T23:40:14.982Z"
+  "generated": "2026-12-23T00:34:25.607Z"
 }
