@@ -2,15 +2,6 @@
   "v": 1,
   "apps": [
     {
-      "id": "beat",
-      "name": "DODO BEAT",
-      "version": "1.0.5",
-      "news": "BEAT 1.0.5: празна лента, триене на плейлист, бъгове",
-      "bundle": "pkgs/beat-1.0.5.dodomod",
-      "sha256": "eaca5b8e5cb3f1e3c60453e218a0a6fc2451952a97d64d341ffac763042b9b9b",
-      "size": 63178
-    },
-    {
       "id": "grab",
       "name": "GRAB",
       "version": "1.0.4",
@@ -18,8 +9,17 @@
       "bundle": "pkgs/grab-1.0.4.dodomod",
       "sha256": "5aff5e92a77e52a72260f6172235806d1f85e17d6fe99dceb312a164045bfc99",
       "size": 36562
+    },
+    {
+      "id": "beat",
+      "name": "DODO BEAT",
+      "version": "1.0.6",
+      "news": "BEAT 1.0.6: албуми + свали албума с GRAB",
+      "bundle": "pkgs/beat-1.0.6.dodomod",
+      "sha256": "c1d66323b054a5486e1d063be5cb74be21120903a8b5cd817ccf259e96f8eed9",
+      "size": 67139
     }
   ],
   "blocked": [],
-  "generated": "2026-12-23T00:34:25.607Z"
+  "generated": "2026-12-23T00:35:12.471Z"
 }
