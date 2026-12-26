@@ -1156,3 +1156,6 @@ body.lang-glitching::before {
 .help-fab:hover .help-say { color: var(--bright); border-color: var(--green); }
 @media (max-width: 760px) { .help-say { display: none; } .help-fab { right: 14px; } }
 #pomosht { scroll-margin-top: 40px; }
+/* балончето излиза само като се доближи мишката */
+.help-say { opacity: 0; transform: translateX(8px); pointer-events: none; transition: opacity .2s, transform .2s; }
+.help-fab:hover .help-say, .help-fab:focus-visible .help-say { opacity: 1; transform: none; }
