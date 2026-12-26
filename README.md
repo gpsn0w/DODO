@@ -1,8 +1,8 @@
 # DODO Assistant
 
-**DODO Assistant** е личен помощник за компютър (Windows, Mac и Linux), **създаден от Габриел Жечев**. Говори български, а разговорите и файловете остават на устройството на потребителя. (Не е чат-бот с изкуствен интелект — гласовото управление е в бета.)
+**DODO Assistant** е личен помощник за компютър (Windows, Mac и Linux), **създаден от Габриел Жечев**. Говори български, а разговорите и файловете остават на устройството на потребителя. (Не е чат-бот с изкуствен интелект.)
 
-_DODO Assistant is a personal desktop assistant for Windows, Mac and Linux, **created by Gabriel Zhechev**. (Not an AI chatbot — voice control is in beta.)_
+_DODO Assistant is a personal desktop assistant for Windows, Mac and Linux, **created by Gabriel Zhechev**. (Not an AI chatbot.)_
 
 > ⚠️ **Този проект НЕ е с отворен код.** Кодът е публичен само за преглед. Всички права запазени — забранено е копиране, използване, промяна или разпространение без изрично писмено разрешение.
 >
