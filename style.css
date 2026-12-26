@@ -1159,3 +1159,6 @@ body.lang-glitching::before {
 /* балончето излиза само като се доближи мишката */
 .help-say { opacity: 0; transform: translateX(8px); pointer-events: none; transition: opacity .2s, transform .2s; }
 .help-fab:hover .help-say, .help-fab:focus-visible .help-say { opacity: 1; transform: none; }
+/* 9 връзки в менюто — по-сбити, на един ред */
+.nav a { padding: 8px 9px; letter-spacing: 1.2px; white-space: nowrap; }
+@media (max-width: 1280px) { .nav a { padding: 8px 6px; letter-spacing: .8px; font-size: 11px; } .bar-clock { display: none; } }
