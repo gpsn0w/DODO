@@ -1145,3 +1145,14 @@ body.lang-glitching::before {
 .diag-box ol { margin: 0 0 12px; padding-left: 22px; line-height: 1.7; }
 .diag-box li b { color: var(--green); }
 .diag-box p { margin: 0; font-size: 13px; opacity: .75; }
+
+/* „?“ горе вдясно — води към „Ако нещо те обърка“ (Габи, 26.12) */
+.help-fab { position: fixed; top: calc(var(--bar-h) + 18px); right: 22px; z-index: 99; display: flex; align-items: center; gap: 10px; flex-direction: row-reverse; text-decoration: none; }
+.help-q { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-family: 'Orbitron', var(--font-mono); font-size: 22px; font-weight: 700; color: var(--bright);
+    background: radial-gradient(circle at 35% 30%, rgba(var(--rgb-green), .35), var(--panel) 70%); border: 1px solid var(--green); box-shadow: 0 0 14px rgba(var(--rgb-green), .45), inset 0 0 10px rgba(var(--rgb-green), .25); transition: transform .2s, box-shadow .2s; }
+.help-say { position: relative; font-family: var(--font-mono); font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--mint); background: var(--panel); border: 1px solid var(--green-2); padding: 8px 12px; white-space: nowrap; box-shadow: 0 0 10px rgba(var(--rgb-green), .2); }
+.help-say::after { content: ""; position: absolute; right: -6px; top: 50%; width: 10px; height: 10px; background: var(--panel); border-top: 1px solid var(--green-2); border-right: 1px solid var(--green-2); transform: translateY(-50%) rotate(45deg); }
+.help-fab:hover .help-q { transform: scale(1.08); box-shadow: 0 0 22px rgba(var(--rgb-green), .7), inset 0 0 12px rgba(var(--rgb-green), .35); }
+.help-fab:hover .help-say { color: var(--bright); border-color: var(--green); }
+@media (max-width: 760px) { .help-say { display: none; } .help-fab { right: 14px; } }
+#pomosht { scroll-margin-top: 40px; }
