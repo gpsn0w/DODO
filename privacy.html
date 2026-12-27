@@ -46,16 +46,16 @@
   </header>
 
   <h1>Политика за поверителност</h1>
-  <div class="updated">Последна редакция: 26 декември 2026 г.</div>
+  <div class="updated">Последна редакция: 27 декември 2026 г.</div>
 
   <p class="lead">DODO е личен помощник, който работи <b>на твоя компютър</b>. Направен е така, че данните ти да остават при теб. Не събираме, не продаваме и не следим личните ти данни.</p>
 
   <div class="box">
-    <b>Накратко:</b> Няма реклами, няма проследяване и разговорите ти не се пазят в облак. Разговорите, бележките и настройките ти живеят само на твоята машина. През сървъра на DODO минава гласовата команда: превръща се в текст и се забравя. Ако не искаш и това, напиши „изключи гласа“. Профилът в DODO е без имейл и без парола: влизаш с ключ за вход (passkey) от телефона. Съобщенията, файловете и синхронизацията са шифровани от край до край: ключовете са само на твоите устройства и ние не можем да прочетем нищо.
+    <b>Накратко:</b> Няма реклами, няма проследяване и разговорите ти не се пазят в облак. Разговорите, бележките и настройките ти живеят само на твоята машина. През сървъра на DODO минава гласовата команда: превръща се в текст и се забравя. Ако не искаш и това, напиши „изключи гласа“. Когато кажеш нещо със свои думи, което DODO не знае наизуст, текстът отива за кратко до сървъра на DODO, за да го разбере, и също се забравя („изключи разбирането“ го спира). Профилът в DODO е без имейл и без парола: влизаш с ключ за вход (passkey) от телефона. Съобщенията, файловете и синхронизацията са шифровани от край до край: ключовете са само на твоите устройства и ние не можем да прочетем нищо.
   </div>
 
   <h2>1. Какви данни събираме</h2>
-  <p>DODO не изисква регистрация. Профилът (за PING, ПРЕХВЪРЛЯНЕ и синхронизацията) е по желание и е без имейл, телефонен номер и парола (виж точка 4). Разговорите, бележките, будилниците и ключовете ти се съхраняват <b>локално на твоето устройство</b>. До нашите сървъри в Cloudflare стигат само записът на гласовата команда (точка 3) и, ако имаш профил, шифрованите пратки между теб, твоите устройства и хората, с които си пишеш. Те се шифроват на компютъра ти с ключ, който не излиза от него, затова ние не можем да ги прочетем.</p>
+  <p>DODO не изисква регистрация. Профилът (за PING, ПРЕХВЪРЛЯНЕ и синхронизацията) е по желание и е без имейл, телефонен номер и парола (виж точка 4). Разговорите, бележките, будилниците и ключовете ти се съхраняват <b>локално на твоето устройство</b>. До нашите сървъри в Cloudflare стигат само записът на гласовата команда и текстът на свободно казаните команди (точка 3) и, ако имаш профил, шифрованите пратки между теб, твоите устройства и хората, с които си пишеш. Те се шифроват на компютъра ти с ключ, който не излиза от него, затова ние не можем да ги прочетем.</p>
 
   <h2>2. Интернет — кога и защо</h2>
   <p>С писане DODO върши основното и без интернет. Връзка се ползва за няколко ясни неща:</p>
@@ -66,7 +66,9 @@
     <li><b>Музика и сваляне</b> — DODO BEAT пуска от YouTube и търси обложки в iTunes; DODO GRAB сваля от връзката, която поставиш.</li>
     <li><b>Вграденият браузър</b> — сайтовете, които сам отваряш.</li>
     <li><b>PING, ПРЕХВЪРЛЯНЕ и синхронизация</b> — само ако имаш профил; всичко е шифровано от край до край (точка 4).</li>
-    <li><b>Гласови команди</b> — виж точка 3.</li>
+    <li><b>Гласови команди и свободни думи</b> — виж точка 3.</li>
+    <li><b>Gmail, Календар и Задачи</b> (приложения в DODO STORE) — само ако ги свържеш с Google; DODO говори директно с Google и пази достъпа само на компютъра ти.</li>
+    <li><b>DODO ДОМ</b> — телевизорите говорят с DODO направо по домашната мрежа; Xbox-ът — по мрежата и, ако го свържеш, през облака на Microsoft.</li>
     <li><b>DODO STORE и обновления</b> — проверка при пускане и на няколко часа. Поправките на вградените приложения се свалят сами (можеш да го изключиш; критичните се слагат винаги). Новото DODO се сваля само когато ти натиснеш.</li>
   </ul>
   <p>Тези заявки съдържат само необходимото (например името на града за времето) и не носят твоя самоличност.</p>
@@ -80,7 +82,15 @@
     <li>Не искаш звукът да излиза от компютъра? Напиши „изключи гласа“ и ползвай DODO с писане. Връщаш го с „включи гласа“.</li>
   </ul>
 
-  <h2>4. Съхранение и защита</h2>
+    <h3>Разбирането на свободни думи</h3>
+  <ul>
+    <li>Познатите команди DODO ги разбира направо на компютъра ти. Само когато кажеш нещо със свои думи, което не знае, текстът (до 400 знака) отива криптирано до сървъра на DODO в Cloudflare и оттам до езиков модел в Cloudflare Workers AI. Моделът само го превежда в команди, които DODO вече умее — сам не прави нищо.</li>
+    <li>С текста отива и малко контекст, за да разбере „я“ и „това“: заглавието и адресът (без частта след „?“) на отворената страница в браузъра, коя песен свири и имената на приложенията ти от DODO STORE.</li>
+    <li>Сървърът на DODO не пази нито текста, нито контекста. Броим само колко въпроса за деня са минали от един интернет адрес (до 100), зад отпечатък, който се сменя всеки ден.</li>
+    <li>Не искаш? Напиши „изключи разбирането“ — тогава DODO разбира само командите, които знае наизуст, и нищо не отива в облака. Връщаш го с „включи разбирането“.</li>
+  </ul>
+
+<h2>4. Съхранение и защита</h2>
   <p>Данните ти се пазят в папката на приложението на твоя компютър. Чувствителните неща (заключени бележки, ключове) са <b>шифровани с твой ключ/код</b> — само ти можеш да ги отвориш. Ние нямаме достъп до тях.</p>
 
   <h3>Профилът в DODO (PING, ПРЕХВЪРЛЯНЕ, синхронизация)</h3>
@@ -114,7 +124,7 @@
   <p>Приложението DODO <b>не използва рекламни бисквитки и не прави аналитично проследяване</b>. Този уебсайт е статичен и не поставя проследяващи бисквитки.</p>
 
   <h2>6. Трети страни</h2>
-  <p>Услугите, до които DODO се обръща по твое желание (Open-Meteo, източниците на новини, YouTube, iTunes и другите платформи за музика), имат собствени политики за поверителност. DODO не им предоставя твои лични данни.</p>
+  <p>Услугите, до които DODO се обръща по твое желание (Open-Meteo, източниците на новини, YouTube, iTunes и другите платформи за музика, Groq, Cloudflare, Google и Microsoft, ако свържеш тези приложения), имат собствени политики за поверителност. DODO не им предоставя твои лични данни.</p>
 
   <h2>7. Деца</h2>
   <p>DODO не е насочен към деца под 13 години и не събира съзнателно данни от тях.</p>
@@ -127,7 +137,7 @@
 
   <div class="en">
     <h2>Privacy Policy (English)</h2>
-    <p>DODO is a personal assistant that runs <b>on your own computer</b>. It is built so your data stays with you. We do <b>not</b> sell or track your personal data, and your conversations are not stored in a cloud — only two things pass through DODO's servers: the spoken command, which is turned into text and immediately forgotten (type „изключи гласа“ to turn voice off), and device sync, only if you turn it on, encrypted on your computer so we cannot read it.</p>
+    <p>DODO is a personal assistant that runs <b>on your own computer</b>. It is built so your data stays with you. We do <b>not</b> sell or track your personal data, and your conversations are not stored in a cloud — only a few things pass through DODO's servers: the spoken command, which is turned into text and immediately forgotten (type „изключи гласа“ to turn voice off); commands said in your own words that DODO does not know by heart, sent with a little context (the open web page's title and address, the song playing, your STORE app names) to a language model in Cloudflare Workers AI and not stored (type „изключи разбирането“ to turn it off); and, only if you have a profile, PING, transfer and sync, encrypted on your computer so we cannot read them.</p>
     <p>DODO stores your conversations, notes and settings <b>locally on your device</b>; sensitive items are encrypted with your own key. It connects to the internet only for things you ask for — weather (Open-Meteo), news headlines, answering questions via public web search (e.g., DuckDuckGo), playing and downloading music (YouTube, with covers from iTunes), and the store and updates (fixes for the built-in apps download by themselves; you can turn this off, except for critical ones) — and those requests do not carry your identity. The microphone is off by default and turns on only when you press the mic button; DODO's own voice runs <b>on your device</b>. Voice commands need internet: the short recording goes over HTTPS to DODO's Cloudflare server and on to <b>Groq</b> (Whisper), or Cloudflare Workers AI as a fallback, to become text; DODO's server does <b>not store</b> the audio or the text. Honestly: this is the one thing that is not end-to-end encrypted, because Groq (USA) and Cloudflare must process the audio — that is why voice is optional. A random install number goes with it. To prevent overload we count the seconds of speech per internet address per day; the address itself is not kept, only a one-way fingerprint that changes daily and is deleted after about 25 hours. The app uses no advertising cookies and no analytics tracking.</p>
     <p><b>DODO profile (PING, transfer, sync):</b> optional, with no email, phone number or password — you sign in with a <b>passkey</b> on your phone. Keys are created on your devices and never leave them; messages, files and sync are <b>end-to-end encrypted</b> (X25519, Ed25519, AES-256 / XChaCha20). Your data lives on your devices, which sync directly with each other. DODO's server keeps only a hash of your @name and your public key, device numbers, and encrypted packages until they are delivered (deleted at once, or after 7 days at most) — no conversations, contacts, who-talks-to-whom, IP addresses or logs. Anyone who gets into the server — including us or an authority — finds only encrypted data without keys. You get 12 recovery words once; without them and your phone, nobody, including us, can restore the profile.</p>
     <p>Questions? Contact <a href="mailto:gzhechev01@proton.me">gzhechev01@proton.me</a>.</p>
