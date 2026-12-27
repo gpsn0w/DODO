@@ -35,7 +35,7 @@
 <meta name="twitter:image" content="https://gpsn0w.github.io/DODO/logo.png">
 
 <link rel="icon" href="logo.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=24">
+<link rel="stylesheet" href="style.css?v=25">
 
 <!-- Структурирани данни (schema.org): казват на търсачките, че Габриел Жечев
      е СЪЗДАТЕЛЯТ на DODO Assistant — за да излиза така при търсене на името му. -->
@@ -114,7 +114,7 @@
 		<a href="#songs" data-en="Music">Музика</a>
 		<a href="#report" data-en="Report">Сигнали</a>
 	</nav>
-	<button class="lang-toggle" id="langToggle" aria-label="Език / Language">
+	<button class="lang-toggle" id="langToggle" aria-label="Език / Language" hidden style="display:none">
 		<span class="lang-bg on">BG</span><span class="lang-sep">|</span><span class="lang-en">EN</span>
 	</button>
 	<div class="bar-clock" id="barClock">--:--:--</div>
@@ -653,6 +653,7 @@
 <script src="three.min.js"></script>
 <script src="hero-core.js?v=4"></script>
 <script src="bg-field.js?v=4"></script>
+<script>try{localStorage.setItem("dodo-lang","bg")}catch(e){}</script>
 <script src="site.js?v=11"></script>
 <script src="smart-download.js?v=7"></script>
 <a class="help-fab" href="#pomosht" aria-label="Проблем с инсталирането?"><span class="help-q">?</span><span class="help-say" data-en="Having trouble installing?">Имаш проблем с инсталирането?</span></a>
