@@ -94,22 +94,9 @@ DODO Е БЕЗПЛАТЕН, НО НЕ Е БЕЗ СОБСТВЕНИК
 
 ЧУЖДИ СЪСТАВКИ
 
-Софтуерът ползва програми и библиотеки на трети лица, всяка със свой
-собствен лиценз, който остава в сила за нея:
-
-  Electron, Node.js, Express          MIT
-  three.js                            MIT
-  Piper, piper-phonemize              MIT
-  eSpeak NG (към Piper)               GPL-3.0
-  ONNX Runtime                        MIT
-  openWakeWord (звуков модел)         Apache-2.0
-  Ghostery/Cliqz adblocker            MPL-2.0
-  Deno                                MIT
-  yt-dlp                              Unlicense
-  FFmpeg                              LGPL / GPL според сглобяването
-  Play, DejaVu Sans (шрифтове)        OFL / Bitstream Vera
-
-Тези условия НЕ се отнасят до изброените по-горе чужди съставки.
+Софтуерът съдържа съставки на трети лица, всяка със свой собствен лиценз,
+който остава в сила за нея. Списъкът е във файла THIRD-PARTY-NOTICES.txt
+в папката на програмата. Тези условия НЕ се отнасят до тези съставки.
 
 
 SUMMARY IN ENGLISH
