@@ -1162,3 +1162,9 @@ body.lang-glitching::before {
 /* 9 връзки в менюто — по-сбити, на един ред */
 .nav a { padding: 8px 9px; letter-spacing: 1.2px; white-space: nowrap; }
 @media (max-width: 1280px) { .nav a { padding: 8px 6px; letter-spacing: .8px; font-size: 11px; } }
+
+/* значки за доверие (под свалянето) */
+.trust-badges{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px auto 6px;max-width:900px}
+.trust-badges .tb{display:inline-flex;font:12px/1 "Share Tech Mono",monospace;border:1px solid rgba(34,197,94,.45);border-radius:4px;overflow:hidden;letter-spacing:.04em}
+.trust-badges .tb i{font-style:normal;padding:7px 9px;background:rgba(255,255,255,.04);color:#8fb9a0;text-transform:uppercase}
+.trust-badges .tb b{padding:7px 10px;background:rgba(34,197,94,.14);color:#d6ffe9;font-weight:400}
