@@ -2,15 +2,6 @@
   "v": 1,
   "apps": [
     {
-      "id": "beat",
-      "name": "DODO BEAT",
-      "version": "1.0.6",
-      "news": "BEAT 1.0.6: албуми + свали албума с GRAB",
-      "bundle": "pkgs/beat-1.0.6.dodomod",
-      "sha256": "c1d66323b054a5486e1d063be5cb74be21120903a8b5cd817ccf259e96f8eed9",
-      "size": 67139
-    },
-    {
       "id": "grab",
       "name": "GRAB",
       "version": "1.0.5",
@@ -18,8 +9,17 @@
       "bundle": "pkgs/grab-1.0.5.dodomod",
       "sha256": "d904177bf17e8a59e7aada96e46b352af381963f4f6007856b8ca3c2a6693e8f",
       "size": 42032
+    },
+    {
+      "id": "beat",
+      "name": "DODO BEAT",
+      "version": "1.0.7",
+      "news": "BEAT 1.0.7: по-чист звук (Opus), без пауза между песните, значка за качеството",
+      "bundle": "pkgs/beat-1.0.7.dodomod",
+      "sha256": "f1b565b15ee9802c6ab78186c658eaf6d71ec809e94c38e9e16ed4a3a5db1a76",
+      "size": 70179
     }
   ],
   "blocked": [],
-  "generated": "2026-12-28T13:12:53.150Z"
+  "generated": "2026-12-28T13:15:45.131Z"
 }
