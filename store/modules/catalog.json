@@ -13,13 +13,13 @@
     {
       "id": "beat",
       "name": "DODO BEAT",
-      "version": "1.0.7",
-      "news": "BEAT 1.0.7: по-чист звук (Opus), без пауза между песните, значка за качеството",
-      "bundle": "pkgs/beat-1.0.7.dodomod",
-      "sha256": "f1b565b15ee9802c6ab78186c658eaf6d71ec809e94c38e9e16ed4a3a5db1a76",
-      "size": 70179
+      "version": "1.0.8",
+      "news": "BEAT 1.0.8: като затвориш BEAT, музиката спира напълно",
+      "bundle": "pkgs/beat-1.0.8.dodomod",
+      "sha256": "6244be7918f7d25d4402c9b810ae47493571e77ab69ec73d85f2cd3627878143",
+      "size": 70743
     }
   ],
   "blocked": [],
-  "generated": "2026-12-28T13:15:45.131Z"
+  "generated": "2026-12-28T14:56:33.242Z"
 }
